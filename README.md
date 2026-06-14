@@ -1,2 +1,3 @@
 # hello-6y
 这个是我用来练习使用github的仓库
+这个是branch1里面的readme，这里显示的内容似乎将与main里的变得不一样了
